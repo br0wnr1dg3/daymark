@@ -1,0 +1,39 @@
+{
+  "name": "daymark",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open source scheduling you can run from one container and one file.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "vitest run",
+    "reset-password": "node --env-file-if-exists=.env scripts/reset-password.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/overpass": "^5.3.1",
+    "ical.js": "^2.2.1",
+    "luxon": "^3.7.2",
+    "next": "^16.5.3",
+    "nodemailer": "^11.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "stripe": "^23.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/luxon": "^3.7.6",
+    "@types/node": "^26.6.12",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
